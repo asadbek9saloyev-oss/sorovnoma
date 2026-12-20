@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sening sevimlilaring 💌</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; padding: 24px; display: grid; place-items: center; background: linear-gradient(145deg, #fff1f5, #f2e9ff); color: #49354e; font-family: Arial, sans-serif; }
+    .card { width: min(100%, 560px); padding: 30px; background: rgba(255,255,255,.95); border-radius: 26px; box-shadow: 0 18px 55px rgba(89,52,99,.15); }
+    .top { text-align: center; }
+    .icon { font-size: 42px; }
+    h1 { margin: 8px 0; color: #854f80; font-size: clamp(27px, 6vw, 36px); }
+    .intro { color: #756779; line-height: 1.6; }
+    label.question { display: block; margin: 19px 0 7px; font-weight: 700; }
+    input[type="text"], textarea { width: 100%; padding: 13px 14px; border: 1px solid #e6d7e8; border-radius: 13px; font: inherit; color: #49354e; background: #fffafd; outline: none; }
+    input:focus, textarea:focus { border-color: #bd83b4; box-shadow: 0 0 0 3px #f4e5f2; }
+    .consent { display: flex; gap: 10px; align-items: flex-start; margin-top: 20px; color: #756779; font-size: 13px; line-height: 1.5; }
+    .consent input { margin-top: 3px; accent-color: #a65c98; }
+    button { width: 100%; border: 0; border-radius: 999px; padding: 14px 20px; margin-top: 22px; cursor: pointer; color: white; background: #a65c98; font-size: 15px; font-weight: 700; }
+    button:hover { background: #914d85; }
+    .note { margin: 15px 0 0; color: #837489; font-size: 12px; line-height: 1.5; text-align: center; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <header class="top">
+      <div class="icon" aria-hidden="true">💌</div>
+      <h1>Sening sevimlilaring</h1>
+      <p class="intro">Seni yanada yaxshiroq bilishni istayman 😊 5 ta savolga javob ber!</p>
+    </header>
+
+    <form action="https://formsubmit.co/asadbek9saloyev@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="Taklifnoma sahifasidan yangi javoblar 💌" />
+      <input type="hidden" name="_template" value="table" />
+
+      <label class="question" for="color">1. Eng yoqtirgan ranging qaysi?</label>
+      <input id="color" name="Sevimli rang" type="text" placeholder="Masalan: binafsha" required />
+
+      <label class="question" for="car">2. Qaysi mashina senga ko‘proq yoqadi?</label>
+      <input id="car" name="Yoqtirgan mashina" type="text" placeholder="Masalan: Mercedes-Benz" required />
+
+      <label class="question" for="food">3. Eng sevimli taoming nima?</label>
+      <input id="food" name="Sevimli taom" type="text" placeholder="Javobingni yoz" required />
+
+      <label class="question" for="date">4. Ideal uchrashuv sen uchun qanday bo‘ladi?</label>
+      <textarea id="date" name="Ideal uchrashuv" rows="2" placeholder="Masalan: sayr va birga qahva ichish" required></textarea>
+
+      <label class="question" for="music">5. Qaysi qo‘shiq yoki musiqani ko‘p tinglaysan?</label>
+      <input id="music" name="Sevimli musiqa" type="text" placeholder="Qo‘shiq yoki ijrochi nomi" required />
+
+      <label class="consent"><input type="checkbox" required /> <span>Javoblarim sahifa egasining emailiga yuborilishini tushundim.</span></label>
+      <button type="submit">Javoblarimni yubor 💌</button>
+      <p class="note">Javoblar email orqali yuboriladi. Yuborish uchun internet kerak bo‘ladi.</p>
+    </form>
+  </main>
+</body>
+</html>
